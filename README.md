@@ -2,9 +2,9 @@
 
 *Guides, prompts and skills from Noelle Russell · AI Leadership Institute*
 
-Welcome, builder! **The 12 Days of AI** is a 12-day challenge that runs from Saturday, December 12 to Wednesday, December 23, 2026. Each day you learn one idea, build one layer of your business with AI, and put one AI skill to work. The layers stack, so by the end you have a working business-in-a-box: your brand and buyer, an offer worth buying, a free gift and landing page, a CRM pipeline, booking, your sales call or Video Sales Letter, follow-up emails that run on their own, a live event funnel, a 24/7 AI front desk, borrowed trust through reviews, referrals and partners, and a checkout ready for your first real sale.
+Welcome, builder! **The 12 Days of AI** is a 12-day challenge that runs from Saturday, December 12 to Wednesday, December 23, 2026. Each day you learn one idea, build one layer of your business with AI, and put one AI skill to work. The layers stack, so by the end you have a working business-in-a-box: your brand and buyer, an offer worth buying, a free gift and landing page, a CRM pipeline, booking, your sales call or Video Sales Letter, follow-up emails that run on their own, a live event funnel, a 24/7 AI front desk, borrowed trust through reviews, referrals and partners, a checkout ready for your first real sale, and a traffic plan, scoreboard and live launch.
 
-This repo holds the guides, prompts, slide decks and skills for the challenge so far, up to **Day 10 · Checkout and Terms: Be Ready to Be Paid** (Tuesday, December 22, 2026).
+This repo holds the guides, prompts, slide decks and skills for the challenge so far, up to the **Challenge Finale (Days 11 & 12: Measure, Optimize & Launch)** (Wednesday, December 23, 2026).
 
 **Our golden rule for all 12 days: AI drafts, you decide.** AI gives you a fast first draft. You check every claim, number and promise, and you make the final call before anything reaches a real buyer.
 
@@ -12,13 +12,13 @@ Join the community for replays, questions and your wins: https://skool.com/ilove
 
 ## Start Here · Quick Links
 
-**Today's session: Day 10 · Checkout and Terms: Be Ready to Be Paid** (Tuesday, December 22, 8:00–9:00 PM ET)
+**Today's session: Challenge Finale · Days 11 & 12: Measure, Optimize & Launch** (Wednesday, December 23, 8:00–9:00 PM ET)
 
-- [Day 10 overview, homework and #Day10Win](day-10/README.md)
-- Day 10 Lab Guide: [PDF](guides/12-Days-of-AI-Day-10-Checkout-and-Terms-Lab-Guide.pdf) · [Markdown](guides/day-10-checkout-and-terms-lab-guide.md), with checkout flow mapping, GoHighLevel Order Form setup, `checkout.md`, and the First-Dollar Test
-- [Day 10 prompts: Starter Prompt, Order Bump Brainstormer, and Order-Confirmation Email](prompts/day-10-checkout-and-terms.md)
-- [Day 10 slide deck (PDF)](decks/12-Days-of-AI-Day-10-Checkout-and-Terms-v1.pdf)
-- [Today's skill: Prepare Your Checkout and Terms](skills/10-prepare-your-checkout-and-terms/SKILL.md)
+- [Challenge Finale overview, homework and #Day12Win](day-11-12/README.md)
+- Challenge Finale Lab Guide: [PDF](guides/12-Days-of-AI-Day-11-12-Challenge-Finale-Lab-Guide.pdf) · [Markdown](guides/day-11-12-challenge-finale-lab-guide.md), with funnel measurement in GoHighLevel, the Daily Scoreboard, Top 10 checklist, `traffic-and-scoreboard.md`, `launch.md`, and Responsible AI at Launch
+- [Challenge Finale prompts: Dashboard Builder, 7-Day Traffic Plan, Launch Run of Show, and Top-10 Optimizer](prompts/day-11-12-challenge-finale.md)
+- [Challenge Finale slide deck (PDF)](decks/12-Days-of-AI-Day-11-12-Challenge-Finale-v1.pdf)
+- [Today's skills: Read Your Numbers](skills/11-read-your-numbers/SKILL.md) · [Launch Your Business](skills/12-launch-your-business/SKILL.md)
 
 **GoHighLevel**
 
@@ -40,15 +40,16 @@ Join the community for replays, questions and your wins: https://skool.com/ilove
 | Folder or file | What's inside |
 |---|---|
 | [ghl-snapshots.md](ghl-snapshots.md) | GoHighLevel setup hub: the GoHighLevel affiliate link, Net New Only vs. Full explained, and every Snapshot share link for Days 3–7 |
-| [guides/](guides/) | [Day 10 Checkout and Terms Lab Guide (PDF)](guides/12-Days-of-AI-Day-10-Checkout-and-Terms-Lab-Guide.pdf) · [Day 10 Checkout and Terms Lab Guide (Markdown)](guides/day-10-checkout-and-terms-lab-guide.md) · [Day 9 Reviews, Referrals and Partners Lab Guide (PDF)](guides/12-Days-of-AI-Day-9-Reviews-Referrals-and-Partners-Lab-Guide.pdf) · [Day 9 Reviews, Referrals and Partners Lab Guide (Markdown)](guides/day-09-reviews-referrals-and-partners-lab-guide.md) · [Day 8 Conversation AI Lab Guide (PDF)](guides/12-Days-of-AI-Day-8-Conversation-AI-Lab-Guide.pdf) · [Day 8 Conversation AI Lab Guide (Markdown)](guides/day-08-conversation-ai-lab-guide.md) · [Participant Guide (PDF, v4)](guides/12-Days-of-AI-Participant-Guide-v4.pdf) · [Build Lab Guide (Markdown)](guides/build-lab-guide.md) · [Build Lab Guide (PDF)](guides/12-Days-of-AI-Build-Lab-Guide-Fri-Dec-18.pdf) · [GitHub Basics Lab Guide (optional)](guides/github-basics-lab-guide.md), also as a [PDF](guides/github-basics-lab-guide.pdf) and [plain text](guides/github-basics-lab-guide-plaintext.txt) |
-| [prompts/](prompts/) | Every prompt from Days 1–10, in full, one file per day, plus the [prompt index](prompts/README.md) and the [offer.md template](prompts/offer-template.md) |
-| [decks/](decks/) | [Day 7 Live Event Funnel slide deck (PDF)](decks/12-Days-of-AI-Day-7-Live-Event-Funnel-v1.pdf) · [Day 8 Conversation AI slide deck (PDF)](decks/12-Days-of-AI-Day-8-Conversation-AI-v1.pdf) · [Day 9 Reviews, Referrals and Partners slide deck (PDF)](decks/12-Days-of-AI-Day-9-Reviews-Referrals-and-Partners-v1.pdf) · [Day 10 Checkout and Terms slide deck (PDF)](decks/12-Days-of-AI-Day-10-Checkout-and-Terms-v1.pdf) |
+| [guides/](guides/) | [Challenge Finale Lab Guide (PDF)](guides/12-Days-of-AI-Day-11-12-Challenge-Finale-Lab-Guide.pdf) · [Challenge Finale Lab Guide (Markdown)](guides/day-11-12-challenge-finale-lab-guide.md) · [Day 10 Checkout and Terms Lab Guide (PDF)](guides/12-Days-of-AI-Day-10-Checkout-and-Terms-Lab-Guide.pdf) · [Day 10 Checkout and Terms Lab Guide (Markdown)](guides/day-10-checkout-and-terms-lab-guide.md) · [Day 9 Reviews, Referrals and Partners Lab Guide (PDF)](guides/12-Days-of-AI-Day-9-Reviews-Referrals-and-Partners-Lab-Guide.pdf) · [Day 9 Reviews, Referrals and Partners Lab Guide (Markdown)](guides/day-09-reviews-referrals-and-partners-lab-guide.md) · [Day 8 Conversation AI Lab Guide (PDF)](guides/12-Days-of-AI-Day-8-Conversation-AI-Lab-Guide.pdf) · [Day 8 Conversation AI Lab Guide (Markdown)](guides/day-08-conversation-ai-lab-guide.md) · [Participant Guide (PDF, v4)](guides/12-Days-of-AI-Participant-Guide-v4.pdf) · [Build Lab Guide (Markdown)](guides/build-lab-guide.md) · [Build Lab Guide (PDF)](guides/12-Days-of-AI-Build-Lab-Guide-Fri-Dec-18.pdf) · [GitHub Basics Lab Guide (optional)](guides/github-basics-lab-guide.md), also as a [PDF](guides/github-basics-lab-guide.pdf) and [plain text](guides/github-basics-lab-guide-plaintext.txt) |
+| [prompts/](prompts/) | Every prompt from Days 1–12, in full, one file per day (or finale), plus the [prompt index](prompts/README.md) and the [offer.md template](prompts/offer-template.md) |
+| [decks/](decks/) | [Day 7 Live Event Funnel slide deck (PDF)](decks/12-Days-of-AI-Day-7-Live-Event-Funnel-v1.pdf) · [Day 8 Conversation AI slide deck (PDF)](decks/12-Days-of-AI-Day-8-Conversation-AI-v1.pdf) · [Day 9 Reviews, Referrals and Partners slide deck (PDF)](decks/12-Days-of-AI-Day-9-Reviews-Referrals-and-Partners-v1.pdf) · [Day 10 Checkout and Terms slide deck (PDF)](decks/12-Days-of-AI-Day-10-Checkout-and-Terms-v1.pdf) · [Challenge Finale slide deck (PDF)](decks/12-Days-of-AI-Day-11-12-Challenge-Finale-v1.pdf) |
 | [skills/](skills/) | The 12 AI Skills of Christmas as SKILL.md files, each in a folder named for what you will do or learn, plus the [skills index](skills/README.md) |
 | [day-06/](day-06/) | Day 6 homework, the Snapshot 06 · Nurture v2 import links, and the #Day6Win template |
 | [day-07/](day-07/) | Day 7 overview and homework, the Snapshot 07 · Event v1 import links, and the #Day7Win template |
 | [day-08/](day-08/) | Day 8 overview and homework, links to the Day 8 Lab Guide, and the #Day8Win template |
 | [day-09/](day-09/) | Day 9 overview and homework, links to the Day 9 Lab Guide, and the #Day9Win template |
 | [day-10/](day-10/) | Day 10 overview and homework, links to the Day 10 Lab Guide, and the #Day10Win template |
+| [day-11-12/](day-11-12/) | Challenge Finale overview and homework, links to the Finale Lab Guide, and the #Day12Win template |
 
 ## The Path So Far
 
@@ -64,11 +65,11 @@ Join the community for replays, questions and your wins: https://skool.com/ilove
 | Day 7 · Sat, Dec 19 | Live event funnel: teach, then offer (Snapshot 07 · Event) |
 | Day 8 · Sun, Dec 20 | Conversation AI: your 24/7 front desk |
 | Day 9 · Mon, Dec 21 | Reviews, referrals and partners: borrowed trust |
-| **Day 10 · Tue, Dec 22** | **Checkout and terms: be ready to be paid** |
-| Day 11 · Wed, Dec 23 | Challenge Finale: traffic, scoreboard & launch (coming up) |
+| Day 10 · Tue, Dec 22 | Checkout and terms: be ready to be paid |
+| **Challenge Finale · Days 11 & 12 · Wed, Dec 23** | **Measure, optimize & launch: traffic, scoreboard and flip the switch** |
 
 ## A Note on Day Numbers
 
-The day numbers in this repo follow the challenge as it is running now: Thursday, December 17 was **Day 5**, recorded as two sessions (Session 1, Booking, and Session 2, The Sales Call & Video Sales Letter). Friday, December 18 was **Day 6**, the Email Nurture Engine. Saturday, December 19 was **Day 7**, the Live Event Funnel, Sunday, December 20 was **Day 8**, Conversation AI, Monday, December 21 was **Day 9**, Reviews, Referrals and Partners, and today, Tuesday, December 22, is **Day 10**, Checkout and Terms.
+The day numbers in this repo follow the challenge as it is running now: Thursday, December 17 was **Day 5**, recorded as two sessions (Session 1, Booking, and Session 2, The Sales Call & Video Sales Letter). Friday, December 18 was **Day 6**, the Email Nurture Engine. Saturday, December 19 was **Day 7**, the Live Event Funnel, Sunday, December 20 was **Day 8**, Conversation AI, Monday, December 21 was **Day 9**, Reviews, Referrals and Partners, Tuesday, December 22 was **Day 10**, Checkout and Terms, and today, Wednesday, December 23, is the **Challenge Finale (Days 11 & 12)**, Measure, Optimize & Launch.
 
 AI drafts, you decide. See you in the community at https://skool.com/iloveai!

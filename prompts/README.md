@@ -1,10 +1,10 @@
-# Prompts · Days 1–10
+# Prompts · Days 1–12
 
 Every prompt below is copied in full, exactly as it was shared with participants. Fill every [bracket] with your own details and keep every other sentence as written.
 
 **AI drafts, you decide.** Read what comes back, check every claim and number, and edit it in your own voice before anyone sees it.
 
-The day numbers here follow the challenge as it is running now: Friday, December 18 is **Day 6**, the Sales Call & VSL session is **Day 5 · Session 2**, Saturday, December 19 is **Day 7**, Sunday, December 20 is **Day 8**, Monday, December 21 is **Day 9**, and Tuesday, December 22 is **Day 10**.
+The day numbers here follow the challenge as it is running now: Friday, December 18 is **Day 6**, the Sales Call & VSL session is **Day 5 · Session 2**, Saturday, December 19 is **Day 7**, Sunday, December 20 is **Day 8**, Monday, December 21 is **Day 9**, Tuesday, December 22 is **Day 10**, and Wednesday, December 23 is the **Challenge Finale (Days 11 & 12)**.
 
 | Day | Prompt | File |
 |---|---|---|
@@ -44,6 +44,10 @@ The day numbers here follow the challenge as it is running now: Friday, December
 | Day 10 | Prompt 1 · Starter Prompt | [day-10-checkout-and-terms.md](day-10-checkout-and-terms.md) |
 | Day 10 | Prompt 2 · Order Bump & Optional Upsell Brainstormer | [day-10-checkout-and-terms.md](day-10-checkout-and-terms.md) |
 | Day 10 | Prompt 3 · Order-Confirmation & Access Welcome Email | [day-10-checkout-and-terms.md](day-10-checkout-and-terms.md) |
+| Challenge Finale · Days 11 & 12 | Prompt 1 · Funnel Metric Dashboard Builder | [day-11-12-challenge-finale.md](day-11-12-challenge-finale.md) |
+| Challenge Finale · Days 11 & 12 | Prompt 2 · 7-Day Traffic Plan & Daily Scoreboard (Day 11 Starter Prompt — Verbatim) | [day-11-12-challenge-finale.md](day-11-12-challenge-finale.md) |
+| Challenge Finale · Days 11 & 12 | Prompt 3 · Launch-Day Run of Show (Day 12 Starter Prompt — Verbatim) | [day-11-12-challenge-finale.md](day-11-12-challenge-finale.md) |
+| Challenge Finale · Days 11 & 12 | Prompt 4 · Funnel Metrics Diagnosis & Top-10 Optimizer | [day-11-12-challenge-finale.md](day-11-12-challenge-finale.md) |
 
 ## Also in this folder
 
