@@ -48,6 +48,7 @@ The day numbers here follow the challenge as it is running now: Friday, December
 | Challenge Finale · Days 11 & 12 | Prompt 2 · 7-Day Traffic Plan & Daily Scoreboard (Day 11 Starter Prompt — Verbatim) | [day-11-12-challenge-finale.md](day-11-12-challenge-finale.md) |
 | Challenge Finale · Days 11 & 12 | Prompt 3 · Launch-Day Run of Show (Day 12 Starter Prompt — Verbatim) | [day-11-12-challenge-finale.md](day-11-12-challenge-finale.md) |
 | Challenge Finale · Days 11 & 12 | Prompt 4 · Funnel Metrics Diagnosis & Top-10 Optimizer | [day-11-12-challenge-finale.md](day-11-12-challenge-finale.md) |
+| Challenge Finale · Days 11 & 12 | Prompt 5 · Compelling Launch Social Media Posts | [day-11-12-challenge-finale.md](day-11-12-challenge-finale.md) |
 
 ## Also in this folder
 

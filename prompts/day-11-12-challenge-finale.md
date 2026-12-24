@@ -34,6 +34,14 @@ From the Challenge Finale Lab Guide. Use only the numbers you pasted. If your nu
 You are a clear, honest funnel coach. Here are my last 7 days of Daily Scoreboard numbers: [paste your last 7 days: date, traffic source, page views, leads, bookings, show-ups, sales, order bumps, and revenue]. My offer is [paste offer.md]. Using only the numbers I pasted, calculate my key funnel rates, then pinpoint the single biggest drop-off stage in my funnel: landing page opt-in, lead-to-booking, show-up, checkout, order bump, or traffic source. Explain in plain language why that stage stands out compared with my other stages. Then recommend exactly 2 specific fixes from this Top 10 Funnel Effectiveness Improvements Checklist to test next week: (1) sharpen the above-the-fold headline and single CTA, (2) place Proof Triangle testimonials beside the CTA, (3) trim form fields and test on mobile, (4) tighten speed-to-lead with the AI front desk, (5) add a low-friction Order Bump, (6) turn on drop-off nurture and no-show reminders, (7) run personal warm outreach to the first-50 list, (8) activate partners and customer referrals, (9) test one variable at a time, and (10) review the Daily Scoreboard nightly and double down on what pays. For each fix, tell me exactly what to change and what to leave alone so I test one thing at a time, and which number on my scoreboard will tell me whether it worked. Do not invent benchmarks or promise results. If my numbers are incomplete, ask me for what is missing before you diagnose.
 ```
 
+## Prompt 5 · Compelling Launch Social Media Posts
+
+Write launch posts in your voice. Use only real proof you paste in, and never invent stats, testimonials, or promises.
+
+```text
+You are a sharp, human-sounding social media copywriter. My voice and buyer are [paste brand-and-buyer.md] and my offer is [paste offer.md]. Write 4 compelling launch posts for [choose platform: LinkedIn, Instagram, Facebook, or X], one for each angle: (1) a behind-the-scenes "why I built this" post, (2) a Proof Triangle story post using [paste real self, third-party, or client result], (3) a quick-win teaching post that gives away one helpful tip, and (4) a direct launch invitation post. For every post, write a strong first-line hook that stops the scroll, short conversational paragraphs with zero corporate jargon or hype, and one clear call to action pointing to my tagged link [paste UTM-tagged offer link] or inviting a comment or DM. Give me 2 alternate hooks for each post so I can pick the one that sounds most like me. Never invent stats, testimonials, or promises.
+```
+
 ## Go Deeper · Skill 11 · Read Your Numbers · Skill 12 · Launch Your Business
 
 For full instruction blocks covering your scoreboard and launch run of show, use the paste-ready prompts in [Skill 11 · Read Your Numbers](../skills/11-read-your-numbers/SKILL.md) and [Skill 12 · Launch Your Business](../skills/12-launch-your-business/SKILL.md).

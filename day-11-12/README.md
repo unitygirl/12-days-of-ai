@@ -19,7 +19,7 @@
 ## Resources
 
 - **Challenge Finale Lab Guide (start here for the build):** [Lab Guide (PDF)](../guides/12-Days-of-AI-Day-11-12-Challenge-Finale-Lab-Guide.pdf) · [Lab Guide (Markdown)](../guides/day-11-12-challenge-finale-lab-guide.md). It includes measuring funnel success in GoHighLevel, the 7-day Daily Scoreboard, the six key funnel metrics, the Top 10 Funnel Effectiveness Improvements Checklist, the pre-flight launch checklist, the launch-day run of show, four full copy-paste AI prompts, and Responsible AI at Launch (`AI drafts, you decide`).
-- [Challenge Finale slide deck (PDF)](../decks/12-Days-of-AI-Day-11-12-Challenge-Finale-v1.pdf)
+- [Challenge Finale slide deck (PDF)](../decks/12-Days-of-AI-Day-11-12-Challenge-Finale-v3.pdf)
 - [Challenge Finale prompts](../prompts/day-11-12-challenge-finale.md)
 - [Skill 11 · Read Your Numbers](../skills/11-read-your-numbers/SKILL.md)
 - [Skill 12 · Launch Your Business](../skills/12-launch-your-business/SKILL.md)
